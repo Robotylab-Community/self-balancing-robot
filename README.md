@@ -136,4 +136,4 @@ The motors have no encoders, so the robot stays near its place but does not retu
 
 ## License
 
-GNU General Public License v3.0. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](LICENSE).
