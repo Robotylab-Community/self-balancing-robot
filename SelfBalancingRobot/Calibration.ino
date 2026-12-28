@@ -20,7 +20,7 @@ void saveDirection(bool ok)
     Serial.println(directionOk ? "Direction confirmed. g is unlocked." : "Direction not confirmed. g is locked.");
 }
 
-// Saves a new zero angle and gyro bias; the Z offset is kept
+// Saves a new zero angle and gyro bias; the Z offset is kept.
 bool measureBalancePoint()
 {
     const int N = 400;
