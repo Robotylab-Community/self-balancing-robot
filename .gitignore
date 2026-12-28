@@ -1,0 +1,17 @@
+# Arduino build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editors and local settings
+.vscode/
+.idea/
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Viewer
+__pycache__/
